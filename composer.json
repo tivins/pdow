@@ -1,0 +1,20 @@
+{
+    "name": "tivins/pdow",
+    "type": "library",
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "Tivins\\Pdow\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Tivins",
+            "email": "pub.git@elabo.fr"
+        }
+    ],
+    "minimum-stability": "stable",
+    "require": {
+      "ext-pdo": "*"
+    }
+}
